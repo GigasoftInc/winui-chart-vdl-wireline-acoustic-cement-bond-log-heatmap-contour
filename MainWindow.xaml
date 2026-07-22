@@ -1,0 +1,15 @@
+<Window
+    x:Class="WirelineVdl.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:pe="using:Gigasoft.ProEssentials"
+    Title="ProEssentials &#8212; Wireline VDL with Contour Injection">
+
+    <!-- WinUI note: unlike WPF, Window here is not a Control - it has no Height/Width/MinWidth,
+         no Loaded event and no Background. Size is set in code (see SizeAndPositionWindow), and
+         the chart is initialized from the CHART's Loaded event, never the window's. -->
+    <Grid>
+        <pe:PesgoWinUI x:Name="Pesgo1" />
+    </Grid>
+
+</Window>
